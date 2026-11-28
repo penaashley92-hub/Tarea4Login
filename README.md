@@ -2,7 +2,7 @@
 
 **Estudiante:** Ashley Peña Perez
 **Matrícula:** 2026/0148
-**Asignatura:** Programación Orientada a Objetos
+**Asignatura:** Programación 
 
 Aplicación de escritorio en Java (Swing) con inicio de sesión y registro de usuarios. Al iniciar sesión muestra el listado de todos los usuarios registrados, desde donde se pueden crear, actualizar y eliminar usuarios. Los datos se guardan en MySQL.
 
@@ -47,7 +47,7 @@ src/
 └── vista/      VentanaBase.java, LoginView.java, FormularioUsuarioView.java, PrincipalView.java
 ```
 
-## Programación Orientada a Objetos
+## P1
 
 | Pilar | Dónde se aplica |
 |---|---|
@@ -56,7 +56,3 @@ src/
 | **Herencia** | `Usuario extends Persona`; `VentanaBase extends JFrame`; `LoginView`, `FormularioUsuarioView` y `PrincipalView` heredan de `VentanaBase`. |
 | **Polimorfismo** | Cada ventana implementa a su manera `inicializarComponentes()` (`@Override`); `UsuarioDAO` implementa `IDao<Usuario>`; `Usuario` sobrescribe `mostrarInfo()` y `toString()`. |
 
-## Patrones de diseño
-
-- **Singleton** – `ConexionBD`: constructor `private`, atributo estático `instancia` y método `getInstancia()`, para que toda la aplicación use una sola conexión.
-- **DAO (Data Access Object)** – `IDao` y `UsuarioDAO`: separan el acceso a la base de datos del código de las ventanas.
